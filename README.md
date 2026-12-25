@@ -1,58 +1,37 @@
-# Oussama SEQQAM
+# Oussama Seqqam
 
-👋 Hi there! I'm Oussama SEQQAM, a Frontend Developer. I specialize in creating dynamic and responsive web and mobile applications using modern frameworks and technologies. Welcome to my GitHub profile!
+**Software Engineer at Wama Link** · Casablanca, Morocco
 
-## About Me
+I build web and mobile applications, from the user interface to the API and database, including AI-powered features. I have three years of professional experience and I am currently studying for a master's degree in artificial intelligence at ENSIAS.
 
-- 📍 **Location:** Casablanca, Morocco
-- 🎓 **Education:**
-  - Digital Architect from 1337 (42 Network) - um6p (2019 – 2023)
-  - Licence degree in Maths and Computer Science from Sultane Moulay Slimane University (2016 – 2020)
-- 🌐 **Languages:**
-  - Arabic (Native/Bilingual)
-  - English (Conversational)
-  - French (Conversational)
+[Portfolio](https://oseqqam.vercel.app) · [LinkedIn](https://linkedin.com/in/oussama-seqqam) · [Email](mailto:oussama.seqqam@outlook.com)
 
-## Professional Experience
+## Experience
 
-### ORA TECHNOLOGIES (Frontend Developer)
-- **Duration:** 10/2023 – present
-- **Location:** Casablanca, Morocco
-- **Responsibilities:**
-  - Developed and maintained high-performance mobile applications using React Native.
-  - Actively participated in code reviews to improve code quality and identify bugs.
-  - Collaborated with team members using Git for version control, ensuring efficient codebase management.
-  - Provided support in troubleshooting and resolving frontend-related issues to enhance user experience.
-
-### SQLI Maroc (Frontend Engineer Intern)
-- **Duration:** 03/2023 – 08/2023
-- **Location:** Rabat, Morocco
-- **Responsibilities:**
-  - Assisted in developing responsive web applications using HTML, CSS, and React.
-  - Conducted code reviews, contributing to bug identification and resolution.
-  - Supported team members in maintaining high code quality standards.
-
-### TECH-57 (Backend Developer Intern)
-- **Duration:** 08/2021 – 11/2021
-- **Location:** Khouribga, Morocco
-- **Responsibilities:**
-  - Developed and maintained server-side components of web applications using Laravel.
-  - Utilized SQL for database management.
+| Role | Company | Period |
+| --- | --- | --- |
+| Software Engineer | Wama Link | May 2026 – Present |
+| Software Engineer | ORA Technologies | Oct 2023 – Feb 2026 |
+| Front-End Developer Intern | SQLI | Mar 2023 – Aug 2023 |
+| Computing Teacher | Ministry of National Education | Sep 2021 – Dec 2022 |
+| Back-End Developer Intern | Tech-57 | Aug 2021 – Nov 2021 |
 
 ## Skills
 
-- **Frontend:** React.js, React Native, Next.js
-- **Backend:** Node.js, Nest.js, Laravel
-- **Tools:** Git, Docker
+| Area | Technologies |
+| --- | --- |
+| Front-end | React, Next.js, TypeScript, Tailwind CSS, React Query, Zustand, Redux |
+| Mobile | React Native, Expo, Flutter |
+| Back-end and data | Node.js, NestJS, Prisma, PostgreSQL, Redis, Laravel |
+| AI | LLM integration, embeddings, semantic search, pgvector |
+| Tools | Docker, GitHub Actions, Linux, Git, Jest |
 
+## Education
 
-## Contact Me
+- **Master's in Artificial Intelligence**, ENSIAS, Rabat (2026 – Present)
+- **Digital Architect**, 1337 Coding School, 42 Network (2019 – 2023)
+- **Bachelor's in Mathematics and Computer Science**, Sultan Moulay Slimane University (2016 – 2020)
 
-- 📧 Email: [oussama.seqqam@outlook.com](mailto:oussama.seqqam@outlook.com)
-- 🔗 LinkedIn: [linkedin.com/in/oussama-seqqam](https://linkedin.com/in/oussama-seqqam)
-- 📝 Medium: [medium.com/@ouseqqam](https://medium.com/@ouseqqam)
+## Languages
 
-Let's connect and create something amazing together!
-
----
-
+Arabic (native), French and English (professional)
